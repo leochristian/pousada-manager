@@ -1,2 +1,20 @@
-# pousada-manager
-Sistema Completo Pousada com Integração Booking e Airbnb
+# Pousada Manager
+
+Sistema PMS para pousadas.
+
+## Stack
+
+- NestJS
+- React
+- Prisma
+- PostgreSQL
+- Docker
+- Redis
+
+## Executar
+
+pnpm install
+
+docker compose up -d
+
+pnpm dev
